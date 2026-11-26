@@ -7,9 +7,9 @@
   "motion": true,
   "iconFill": true,
   "order": [
+    "about",
     "hero",
     "socials",
-    "about",
     "stats",
     "streak",
     "wave",
@@ -21,7 +21,7 @@
     "projects",
     "stack",
     "buttons",
-    "about"
+    "hero"
   ],
   "hero": {
     "greeting": "Hi, I'm",
@@ -44,16 +44,16 @@
     "title": "About me",
     "items": [
       {
-        "icon": "person",
-        "label": "Developer and designer"
+        "icon": "location_on",
+        "label": "Nanjing, Jiangsu"
       },
       {
         "icon": "code",
-        "label": "Mostly frontend"
+        "label": "Golang · C# · DevOps"
       },
       {
-        "icon": "palette",
-        "label": "Into Material Design"
+        "icon": "brand:linux",
+        "label": "Build with Arch/Debian/Fedora"
       }
     ]
   },
