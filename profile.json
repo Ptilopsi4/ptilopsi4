@@ -52,6 +52,10 @@
         "label": "Golang · C# · DevOps"
       },
       {
+        "icon": "psychology",
+        "label": "Agentic engineering · Pi & Codex"
+      },
+      {
         "icon": "brand:linux",
         "label": "Build with Arch/Debian/Fedora"
       }
