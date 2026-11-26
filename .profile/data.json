@@ -1,0 +1,344 @@
+{
+ "key": "a97e46c3",
+ "stars": 4,
+ "contributions": 1560,
+ "repos": 21,
+ "followers": 8,
+ "languages": [
+  [
+   "TypeScript",
+   1689146
+  ],
+  [
+   "Python",
+   349009
+  ],
+  [
+   "JavaScript",
+   247295
+  ],
+  [
+   "Go",
+   131201
+  ],
+  [
+   "HTML",
+   123290
+  ],
+  [
+   "C#",
+   69563
+  ],
+  [
+   "CSS",
+   1218
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 5,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 19,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 8,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 23,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 26,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 17
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "NJUPT_login_script",
+   "url": "https://github.com/Ptilopsi4/NJUPT_login_script",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "njupt-very-smart-class",
+   "url": "https://github.com/Ptilopsi4/njupt-very-smart-class",
+   "text": "南邮智慧课堂录播 → 视频理解 → 带时间戳的课堂摘要。ASR + 课件 + 整段视频理解双路融合，agent 友好的 vsc CLI。",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "lecture-notes",
+    "njupt",
+    "qwen",
+    "typer",
+    "video-understanding"
+   ]
+  },
+  {
+   "name": "ptilopsi4",
+   "url": "https://github.com/Ptilopsi4/ptilopsi4",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "dwell",
+   "url": "https://github.com/Ptilopsi4/dwell",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "NJUPTer",
+   "url": "https://github.com/Ptilopsi4/NJUPTer",
+   "text": "A Jetpack Compose-based timetable app for NJUPT students with local storage and one-click JWXT course import.",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "pi-extensions",
+   "url": "https://github.com/Ptilopsi4/pi-extensions",
+   "text": "A TypeScript monorepo of Pi Coding Agent extensions for automation, planning, language tooling, browser control, web research, Git workflows, and configuration sync.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Gf2Lark",
+   "url": "https://github.com/Ptilopsi4/Gf2Lark",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "Gh2Lark",
+   "url": "https://github.com/Ptilopsi4/Gh2Lark",
+   "text": "GitHub Webhook to Lark (Feishu) bot relay service — format conversion & forwarding in Go",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "sast-people-next",
+   "url": "https://github.com/Ptilopsi4/sast-people-next",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "sast-link-next",
+   "url": "https://github.com/Ptilopsi4/sast-link-next",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "FileViewerDemo",
+   "url": "https://github.com/Ptilopsi4/FileViewerDemo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "sast-link-backend",
+   "url": "https://github.com/Ptilopsi4/sast-link-backend",
+   "text": "A comprehensive personnel management system and OAuth designed to provide a secure and efficient way to manage and authorize access to your applications and services.",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "orbitjob",
+   "url": "https://github.com/Ptilopsi4/orbitjob",
+   "text": "Go job scheduling | Go 任务调度库",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "sast-people",
+   "url": "https://github.com/Ptilopsi4/sast-people",
+   "text": "All in one platform for all post or pre SASTer to manage their profile",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "subconverter",
+   "url": "https://github.com/Ptilopsi4/subconverter",
+   "text": "Utility to convert between various subscription format",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "BassPlayerSharp",
+   "url": "https://github.com/Ptilopsi4/BassPlayerSharp",
+   "text": "原音HQ播放器、BassPlayerSharp",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "x-algorithm",
+   "url": "https://github.com/Ptilopsi4/x-algorithm",
+   "text": "Algorithm powering the For You feed on X",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "SastCsharpWebTest",
+   "url": "https://github.com/Ptilopsi4/SastCsharpWebTest",
+   "text": "The 2025 C# Group Exemption Challenge of NJUPT SAST",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "SastCSharpClientTest",
+   "url": "https://github.com/Ptilopsi4/SastCSharpClientTest",
+   "text": "The 2025 C# Group Exemption Challenge of NJUPT SAST",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Try3DLibs",
+   "url": "https://github.com/Ptilopsi4/Try3DLibs",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Winter-Of-Code-2024",
+   "url": "https://github.com/Ptilopsi4/Winter-Of-Code-2024",
+   "text": "The base code of NJUPT SAST C# Group's WOC 2024",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  }
+ ]
+}
