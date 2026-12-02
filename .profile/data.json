@@ -1,8 +1,8 @@
 {
- "key": "262bd5f9",
+ "key": "8688554c",
  "stars": 4,
- "contributions": 1564,
- "repos": 21,
+ "contributions": 1566,
+ "repos": 22,
  "followers": 8,
  "languages": [
   [
@@ -121,18 +121,22 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 17
  },
  "pins": [],
@@ -160,6 +164,15 @@
     "typer",
     "video-understanding"
    ]
+  },
+  {
+   "name": "ImproveGame",
+   "url": "https://github.com/Ptilopsi4/ImproveGame",
+   "text": "tModLoader MOD 更好的体验",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
   },
   {
    "name": "ptilopsi4",
