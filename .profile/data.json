@@ -1,8 +1,8 @@
 {
- "key": "8f3fd1c0",
+ "key": "47f98321",
  "stars": 4,
- "contributions": 1693,
- "repos": 25,
+ "contributions": 1696,
+ "repos": 26,
  "followers": 8,
  "languages": [
   [
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 19,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 17
  },
  "pins": [],
@@ -176,6 +176,15 @@
     "typer",
     "video-understanding"
    ]
+  },
+  {
+   "name": "njupt-jwglxt-enhanced",
+   "url": "https://github.com/Ptilopsi4/njupt-jwglxt-enhanced",
+   "text": "南邮教务 · Miuix | 南京邮电大学教务系统增强脚本，提供本周课表、成绩查询、选课界面与移动端适配。",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "niri",
