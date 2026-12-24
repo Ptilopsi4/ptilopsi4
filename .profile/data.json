@@ -1,8 +1,8 @@
 {
- "key": "6480f253",
+ "key": "66bed805",
  "stars": 4,
- "contributions": 1699,
- "repos": 26,
+ "contributions": 1700,
+ "repos": 27,
  "followers": 8,
  "languages": [
   [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 24,
     "today": true
    },
@@ -140,7 +140,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 17
  },
  "pins": [],
@@ -168,6 +168,15 @@
     "typer",
     "video-understanding"
    ]
+  },
+  {
+   "name": "PenKaku",
+   "url": "https://github.com/Ptilopsi4/PenKaku",
+   "text": "Cross-platform Rust desktop app and CLI for GRBL pen plotters and handwriting machines: Word-style editor, ruled/grid/table templates, realistic handwriting from single-line SVG fonts, reliable CH340 serial streaming with exact resume. Offline-first.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
   },
   {
    "name": "njupt-jwglxt-enhanced",
