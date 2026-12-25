@@ -1,5 +1,5 @@
 {
- "key": "66bed805",
+ "key": "e8af1064",
  "stars": 4,
  "contributions": 1700,
  "repos": 27,
@@ -133,9 +133,13 @@
    {
     "c": 1,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
